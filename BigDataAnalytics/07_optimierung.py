@@ -16,7 +16,7 @@ def _():
     import daspi as dsp
     import numpy as np
     import pandas as pd
-    from config import PNG, COLOR
+    from BigDataAnalytics.config import PNG, COLOR
 
     return COLOR, PNG, dsp, np, pd
 

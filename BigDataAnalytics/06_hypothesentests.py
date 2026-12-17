@@ -10,7 +10,7 @@ def _():
     import numpy as np
     import pandas as pd
     from matplotlib.patches import FancyArrowPatch
-    from config import PNG, COLOR
+    from BigDataAnalytics.config import PNG, COLOR
 
     return COLOR, FancyArrowPatch, PNG, dsp, np, pd
 

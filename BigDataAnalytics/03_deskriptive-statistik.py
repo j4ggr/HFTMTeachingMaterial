@@ -12,7 +12,7 @@ def _():
     import matplotlib.pyplot as plt
     from matplotlib.patches import FancyArrowPatch, Patch
     from matplotlib.lines import Line2D
-    from config import PNG, COLOR
+    from BigDataAnalytics.config import PNG, COLOR
 
     return COLOR, FancyArrowPatch, Line2D, PNG, Patch, dsp, np, pd
 

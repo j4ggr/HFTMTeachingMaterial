@@ -10,7 +10,7 @@ def _():
     import numpy as np
     import pandas as pd
     from matplotlib.patches import FancyArrowPatch
-    from config import COLOR, PNG
+    from BigDataAnalytics.config import COLOR, PNG
     import matplotlib.pyplot as plt
     from scipy.stats import binom
 

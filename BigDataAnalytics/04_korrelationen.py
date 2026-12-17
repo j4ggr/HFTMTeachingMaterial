@@ -14,7 +14,7 @@ def _():
     import matplotlib.pyplot as plt
     from matplotlib.patches import Patch
     from matplotlib.lines import Line2D
-    from config import COLOR, PNG
+    from BigDataAnalytics.config import COLOR, PNG
 
 
     return COLOR, Line2D, PNG, Patch, StringIO, dsp, pd, plt
